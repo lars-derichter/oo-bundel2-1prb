@@ -9,6 +9,6 @@ public class TestRandomOefeningen {
     System.out.println("Getal van 1 tem 10: " + r.genereerTotEnMet(10));
     System.out.println();
     System.out.println("*** Test genereerMinMax");
-    System.out.println("Getal van 2 tot 6: " + ???);
+    System.out.println("Getal van 2 tot 6: " + r.genereerMinMax(2, 6));
   }
 }

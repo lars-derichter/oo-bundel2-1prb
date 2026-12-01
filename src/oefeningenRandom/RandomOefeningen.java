@@ -18,5 +18,11 @@ public class RandomOefeningen {
   // 2. genereerMinMax
   // methode die een getal genereert tussen min en max (inclusief)
   // bijv. genereerMinMax(2, 6) -> 2, 3, 4, 5 of 6
-
+  public int genereerMinMax(int min, int max) {
+    return random.nextInt(max-min+1) + min;
+    // bijv 2, 3, 4, 5, 6 > 0, 1, 2, 3, 4
+    // reeks van 5 cijfers:
+    // nextInt(5) == nextInt(6-2+1) == nextInt(max-min+1)
+    // 2 erbij tellen om van 0 -> 2 dus + min
+  }
 }
