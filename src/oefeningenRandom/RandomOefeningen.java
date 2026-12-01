@@ -38,7 +38,12 @@ public class RandomOefeningen {
   // methode die een ArrayList returnt met 7 unieke getallen van 1-45 (inclusief)
   public ArrayList<Integer> trekking() {
     ArrayList<Integer> trekking = new ArrayList<>();
-
+    while (trekking.size() < 7) { // we blijven getallen genereren tot er 7 in de lijst zitten
+      int getal = genereerGetal();
+      if (! trekking.contains(getal)) { // we voegen getal alleen toe, als het nog niet in de lijst zit
+        trekking.add(getal);
+      }
+    }
     return trekking;
   }
 }
