@@ -1,5 +1,6 @@
 package oefeningenRandom;
 
+import java.util.ArrayList;
 import java.util.Random;
 
 public class RandomOefeningen {
@@ -27,10 +28,17 @@ public class RandomOefeningen {
   }
 
   // 3. Lotto
-  // 3.1 genereergetal()
+  // 3.1 genereerGetal()
   // methode die een getal van 1-45 genereert (inclusief)
+  public int genereerGetal() {
+    return random.nextInt(45) + 1;
+  }
 
   // 3.2 trekking()
   // methode die een ArrayList returnt met 7 unieke getallen van 1-45 (inclusief)
+  public ArrayList<Integer> trekking() {
+    ArrayList<Integer> trekking = new ArrayList<>();
 
+    return trekking;
+  }
 }

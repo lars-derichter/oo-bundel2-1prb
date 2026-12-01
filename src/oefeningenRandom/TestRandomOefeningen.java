@@ -11,7 +11,7 @@ public class TestRandomOefeningen {
     System.out.println("*** Test genereerMinMax");
     System.out.println("Getal van 2 tot 6: " + r.genereerMinMax(2, 6));
     System.out.println();
-    System.out.println("*** Test genereerGetal")
+    System.out.println("*** Test genereerGetal");
     System.out.println("getal: " + r.genereerGetal());
     System.out.println("*** Test trekking");
     System.out.println("trekking: " + r.trekking());
