@@ -25,4 +25,12 @@ public class RandomOefeningen {
     // nextInt(5) == nextInt(6-2+1) == nextInt(max-min+1)
     // 2 erbij tellen om van 0 -> 2 dus + min
   }
+
+  // 3. Lotto
+  // 3.1 genereergetal()
+  // methode die een getal van 1-45 genereert (inclusief)
+
+  // 3.2 trekking()
+  // methode die een ArrayList returnt met 7 unieke getallen van 1-45 (inclusief)
+
 }
