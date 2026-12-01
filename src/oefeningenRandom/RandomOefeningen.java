@@ -15,4 +15,8 @@ public class RandomOefeningen {
     // en nextInt(5) -> 0, 1, 2, 3, 4 dus +1 nodig
   }
 
+  // 2. genereerMinMax
+  // methode die een getal genereert tussen min en max (inclusief)
+  // bijv. genereerMinMax(2, 6) -> 2, 3, 4, 5 of 6
+
 }
