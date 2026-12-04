@@ -8,7 +8,7 @@ public class StaticOefeningen {
   // printNamenAlfabetisch
   // Deze methode print de namen uit de array onder elkaar in alfabetische
   // volgorde
-  public static void printNamenAlfabestisch(String[] namen) {
+  public static void printNamenAlfabetisch(String[] namen) {
 
   }
 
