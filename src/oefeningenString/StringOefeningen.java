@@ -29,6 +29,18 @@ public class StringOefeningen {
   // returnt true als het woord een palindroom is: dus als het achterstevoren
   // hetzelfde is als normaal, bijv. lepel
   public boolean isPalindroom(String woord) {
-
+    boolean palindroom = true;
+    // we vergelijken de eerste met de laatste, tweede met de voorlaatste etc.
+    // voor lepel -> l met l en e met e
+    // lepel heeft oneven letters de middelste is altijd zichzelf, dus oke dat we daar
+    // niet naar kijken. Dus lus moet helft van woordlengte aantal keer lopen
+    for (int i = 0; i < woord.length() / 2; i++) {
+      if (woord.charAt(i) != woord.charAt(woord.length() - 1 - i)) {
+        // bij lepel: l is 0, laatste is 4 (length - 1 - 0)
+        // e is 1, voorlaatste is 3 (length - 1 - 1)
+        palindroom = false;
+      }
+    }
+    return palindroom;
   }
 }
