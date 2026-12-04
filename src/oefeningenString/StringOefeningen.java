@@ -15,4 +15,12 @@ public class StringOefeningen {
   public String schrapLeestekensSpaties(String zin) {
     return zin.replaceAll("[\\s.,;:?!'\"]", "");
   }
+
+  // Oefening 3
+  // printKlinkerSpatie
+  // Vervang alle klinkers in en string door een spatie en print de string
+  public void printKlinkerSpatie(String woord) {
+    woord = woord.replaceAll();
+    System.out.println(woord);
+  }
 }
