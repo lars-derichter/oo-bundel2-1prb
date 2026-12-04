@@ -9,4 +9,10 @@ public class StringOefeningen {
     System.out.println(woord.toLowerCase());
     System.out.println(woord.toUpperCase());
   }
+
+  // Oefening 2
+  // schrapLeestekensSpaties(String zin): schrapt alle leestekens en spaties uit de zin
+  public String schrapLeestekensSpaties(String zin) {
+    return zin.replaceAll("[\\s.,;:?!'\"]", "");
+  }
 }

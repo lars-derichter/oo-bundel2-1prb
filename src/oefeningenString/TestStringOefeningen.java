@@ -6,5 +6,9 @@ public class TestStringOefeningen {
 
     System.out.println("*** Test printLowerUpperCase");
     so.printLowerUpperCase("Lars");
+    System.out.println();
+    System.out.println("*** Test schrapLeestekensSpaties");
+    System.out.println(so.schrapLeestekensSpaties(" Hallo\t ik ben: 'Lars De Richter'\n" +
+      ", en ik roep soms heel hard!?! Dat is lastig."));
   }
 }
