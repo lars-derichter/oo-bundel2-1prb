@@ -23,4 +23,12 @@ public class StringOefeningen {
     woord = woord.replaceAll("[aeiou]", " ");
     System.out.println(woord);
   }
+
+  // Oefening 4
+  // isPalindroom(String woord):
+  // returnt true als het woord een palindroom is: dus als het achterstevoren
+  // hetzelfde is als normaal, bijv. lepel
+  public boolean isPalindroom(String woord) {
+
+  }
 }

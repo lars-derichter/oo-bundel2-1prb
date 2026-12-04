@@ -13,5 +13,10 @@ public class TestStringOefeningen {
     System.out.println();
     System.out.println("*** Test printKlinkerSpatie");
     so.printKlinkerSpatie("Niemand weet hoe ik heet, maar ik heb het koud.");
+    System.out.println();
+    System.out.println("*** Test isPalindroom");
+    System.out.println("lepel: " + so.isPalindroom("lepel"));
+    System.out.println("effe: " +  so.isPalindroom("effe"));
+    System.out.println("hallo: " +  so.isPalindroom("hallo"));
   }
 }
