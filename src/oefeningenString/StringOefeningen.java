@@ -20,7 +20,7 @@ public class StringOefeningen {
   // printKlinkerSpatie
   // Vervang alle klinkers in en string door een spatie en print de string
   public void printKlinkerSpatie(String woord) {
-    woord = woord.replaceAll();
+    woord = woord.replaceAll("[aeiou]", " ");
     System.out.println(woord);
   }
 }
