@@ -89,6 +89,26 @@ public class StaticOefeningen {
   // returnt true als rekeningNr een geldig Belgisch rekeningnummer is:
   // formaat BE00 0000 0000 0000 en eerste 10 cijfers na BE00 % 97 == laatste 2
   public static boolean isGeldigRekeningNummer(String rekeningNr) {
-    return false;
+    boolean geldig = false;
+    // stap 1: formaat checken met regex
+    // BE, 2 cijfers, spatie, 4 cijfers, spatie, 4 cijfers, spatie, 4 cijfers
+    if (rekeningNr.matches("BE\\d{2} \\d{4} \\d{4} \\d{4}")) {
+      // stap 2: pas rekenen als formaat ok, anders mislukt parseLong
+      // posities in "BE44 2300 7216 0845":
+      // 0-3 BE44, 4 spatie, 5-8 2300, 9 spatie, 10-13 7216, 14 spatie, 15-18 0845
+      // substring(begin, einde): einde telt niet mee
+      String tienCijfers = rekeningNr.substring(5, 9) + rekeningNr.substring(10, 14)
+        + rekeningNr.substring(15, 17); // "2300" + "7216" + "08"
+      String controle = rekeningNr.substring(17); // "45": van 17 tot het einde
+
+      // 10 cijfers past niet in int (max 2147483647) -> long
+      long getal = Long.parseLong(tienCijfers);
+      int rest = Integer.parseInt(controle);
+      // geldig als rest van deling door 97 == laatste 2 cijfers
+      if (getal % 97 == rest) {
+        geldig = true;
+      }
+    }
+    return geldig;
   }
 }
