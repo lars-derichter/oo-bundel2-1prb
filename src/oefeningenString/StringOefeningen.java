@@ -43,4 +43,11 @@ public class StringOefeningen {
     }
     return palindroom;
   }
+
+  // Oefening 5
+  // printWoorden(String zin)
+  // print elk woord van de zin op een nieuwe regel
+  public void printWoorden(String zin) {
+
+  }
 }

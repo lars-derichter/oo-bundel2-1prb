@@ -18,5 +18,8 @@ public class TestStringOefeningen {
     System.out.println("lepel: " + so.isPalindroom("lepel"));
     System.out.println("effe: " +  so.isPalindroom("effe"));
     System.out.println("hallo: " +  so.isPalindroom("hallo"));
+    System.out.println();
+    System.out.println("*** Test printWoorden");
+    so.printWoorden("Het is WK");
   }
 }
