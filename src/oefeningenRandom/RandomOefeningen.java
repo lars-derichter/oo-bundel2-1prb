@@ -44,6 +44,8 @@ public class RandomOefeningen {
         trekking.add(getal);
       }
     }
+    // bonusgetal = laatste getal, dus index size() - 1 (hier 6)
+    System.out.println("Bonusgetal: " + trekking.get(trekking.size() - 1));
     return trekking;
   }
 }
