@@ -48,6 +48,11 @@ public class StringOefeningen {
   // printWoorden(String zin)
   // print elk woord van de zin op een nieuwe regel
   public void printWoorden(String zin) {
-
+    // split(" "): knipt de zin op elke spatie -> array van woorden
+    // "Het is WK" -> {"Het", "is", "WK"}
+    String[] woorden = zin.split(" ");
+    for (String woord : woorden) {
+      System.out.println(woord);
+    }
   }
 }
