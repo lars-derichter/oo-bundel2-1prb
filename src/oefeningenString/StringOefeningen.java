@@ -60,6 +60,14 @@ public class StringOefeningen {
   // printGemiddeldAantalLetters(String zin)
   // returnt het gemiddelde aantal letters per woord
   public double printGemiddeldAantalLetters(String zin) {
-    return 0;
+    String[] woorden = zin.split(" "); // zelfde truc als oefening 5
+    int aantalLetters = 0;
+    for (String woord : woorden) {
+      // leestekens zijn geen letters: hergebruik oefening 2
+      aantalLetters += schrapLeestekensSpaties(woord).length();
+    }
+    // int / int = int: 7 / 3 -> 2 i.p.v. 2.333...
+    // dus eerst casten naar double
+    return (double) aantalLetters / woorden.length;
   }
 }
