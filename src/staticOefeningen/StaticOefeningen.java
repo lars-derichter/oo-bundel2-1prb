@@ -66,6 +66,21 @@ public class StaticOefeningen {
   // returnt een ArrayList met elk uniek woord en hoe vaak het voorkomt
   public static ArrayList<WoordAantal> telWoorden(String[] woorden) {
     ArrayList<WoordAantal> telling = new ArrayList<>();
+    for (String woord : woorden) {
+      // zoekpatroon: staat dit woord al in de telling?
+      boolean gevonden = false;
+      for (WoordAantal wa : telling) {
+        // Strings vergelijken: equals, niet ==
+        if (wa.getWoord().equals(woord)) {
+          wa.verhoogAantal(); // al gezien -> 1 erbij
+          gevonden = true;
+        }
+      }
+      // niet gevonden -> nieuw woord, constructor zet aantal op 1
+      if (!gevonden) {
+        telling.add(new WoordAantal(woord));
+      }
+    }
     return telling;
   }
 }
