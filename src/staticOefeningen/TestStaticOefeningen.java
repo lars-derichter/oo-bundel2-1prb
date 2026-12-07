@@ -21,5 +21,10 @@ public class TestStaticOefeningen {
     StaticOefeningen.printLangsteNaam(namen);
     System.out.println("-- bij gelijke lengte:");
     StaticOefeningen.printLangsteNaam(namenGelijk);
+    System.out.println();
+    System.out.println("*** Test telWoorden");
+    String[] woorden = { "Lars", "Yazan", "Lars", "Anna", "Yazan", "Lars"};
+    // verwacht: [Lars: 3, Yazan: 2, Anna: 1]
+    System.out.println(StaticOefeningen.telWoorden(woorden));
   }
 }

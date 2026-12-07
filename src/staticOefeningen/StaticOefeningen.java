@@ -1,5 +1,6 @@
 package staticOefeningen;
 
+import java.util.ArrayList;
 import java.util.Arrays;
 
 public class StaticOefeningen {
@@ -58,5 +59,13 @@ public class StaticOefeningen {
         System.out.println(naam);
       }
     }
+  }
+
+  // Oefening 7.4
+  // telWoorden
+  // returnt een ArrayList met elk uniek woord en hoe vaak het voorkomt
+  public static ArrayList<WoordAantal> telWoorden(String[] woorden) {
+    ArrayList<WoordAantal> telling = new ArrayList<>();
+    return telling;
   }
 }
