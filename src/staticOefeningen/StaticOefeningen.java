@@ -83,4 +83,12 @@ public class StaticOefeningen {
     }
     return telling;
   }
+
+  // Oefening 8
+  // isGeldigRekeningNummer
+  // returnt true als rekeningNr een geldig Belgisch rekeningnummer is:
+  // formaat BE00 0000 0000 0000 en eerste 10 cijfers na BE00 % 97 == laatste 2
+  public static boolean isGeldigRekeningNummer(String rekeningNr) {
+    return false;
+  }
 }
