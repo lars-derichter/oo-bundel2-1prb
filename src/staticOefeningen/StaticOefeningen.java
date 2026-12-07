@@ -46,6 +46,17 @@ public class StaticOefeningen {
   // langsteNaam
   // deze methode print de langste naam uit de array namen
   public static void printLangsteNaam(String[] namen) {
-
+    // zelfde aanpak als 7.2, maar > i.p.v. < (maximumpatroon)
+    int langste = namen[0].length();
+    for (String naam : namen) {
+      if (naam.length() > langste) {
+        langste = naam.length();
+      }
+    }
+    for (String naam : namen) {
+      if (naam.length() == langste) {
+        System.out.println(naam);
+      }
+    }
   }
 }

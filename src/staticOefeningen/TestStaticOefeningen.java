@@ -9,11 +9,17 @@ public class TestStaticOefeningen {
     System.out.println("*** Test  printNamenAlfabetisch");
     StaticOefeningen.printNamenAlfabetisch(namen);
     System.out.println();
-    // Lars en Anna zijn allebei 4 letters lang -> allebei printen
-    String[] namenGelijk = { "Lars", "Krzysztof", "Anna", "Yazan", "Joshue"};
+    // Lars en Anna: allebei 4 letters, Krzysztof en Sebastian: allebei 9
+    // -> allebei printen
+    String[] namenGelijk = { "Lars", "Krzysztof", "Anna", "Yazan", "Joshue", "Sebastian"};
     System.out.println("*** Test printKortsteNaam");
     StaticOefeningen.printKortsteNaam(namen);
     System.out.println("-- bij gelijke lengte:");
     StaticOefeningen.printKortsteNaam(namenGelijk);
+    System.out.println();
+    System.out.println("*** Test printLangsteNaam");
+    StaticOefeningen.printLangsteNaam(namen);
+    System.out.println("-- bij gelijke lengte:");
+    StaticOefeningen.printLangsteNaam(namenGelijk);
   }
 }
