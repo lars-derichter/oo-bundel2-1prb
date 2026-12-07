@@ -25,7 +25,21 @@ public class StaticOefeningen {
   // kortsteNaam
   // deze methode print de kortste naam uit de array namen
   public static void printKortsteNaam(String[] namen) {
-
+    // stap 1: kortste lengte zoeken (minimumpatroon)
+    // start met de eerste naam, niet met 0: niets is korter dan 0
+    int kortste = namen[0].length();
+    for (String naam : namen) {
+      if (naam.length() < kortste) {
+        kortste = naam.length();
+      }
+    }
+    // stap 2: alle namen met die lengte printen
+    // meerdere namen even kort -> allemaal printen
+    for (String naam : namen) {
+      if (naam.length() == kortste) {
+        System.out.println(naam);
+      }
+    }
   }
 
   // Oefening 7.3
