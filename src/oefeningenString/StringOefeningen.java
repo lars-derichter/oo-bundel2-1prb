@@ -55,4 +55,11 @@ public class StringOefeningen {
       System.out.println(woord);
     }
   }
+
+  // Oefening 6
+  // printGemiddeldAantalLetters(String zin)
+  // returnt het gemiddelde aantal letters per woord
+  public double printGemiddeldAantalLetters(String zin) {
+    return 0;
+  }
 }

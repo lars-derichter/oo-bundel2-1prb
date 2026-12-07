@@ -21,5 +21,11 @@ public class TestStringOefeningen {
     System.out.println();
     System.out.println("*** Test printWoorden");
     so.printWoorden("Het is WK");
+    System.out.println();
+    System.out.println("*** Test printGemiddeldAantalLetters");
+    // 3 + 2 + 2 = 7 letters, 3 woorden -> 2.333...
+    System.out.println(so.printGemiddeldAantalLetters("Het is WK"));
+    // leestekens tellen niet mee: 3 + 4 = 7 letters, 2 woorden -> 3.5
+    System.out.println(so.printGemiddeldAantalLetters("Hey, Lars!"));
   }
 }
