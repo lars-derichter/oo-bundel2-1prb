@@ -1,6 +1,7 @@
 package oefeningenRandom;
 
 import javax.swing.JOptionPane;
+import java.util.ArrayList;
 import java.util.Random;
 
 public class Raadspel {
@@ -45,6 +46,57 @@ public class Raadspel {
   // speelt het raadspel tot de speler stopt of na 10 beurten
   // en toont dan de eindstand
   public void spelen() {
+    // ArrayList kan geen int bevatten -> wrapper-klasse Integer
+    // add(score) met een int: Java zet die zelf om naar Integer
+    ArrayList<Integer> punten = new ArrayList<>();
+    boolean doorgaan = true;
 
+    // stoppen als speler niet meer wil OF na 10 beurten
+    while (doorgaan && punten.size() < 10) {
+      int score = speelRaadspel();
+      punten.add(score);
+      JOptionPane.showMessageDialog(null, "Je score: " + score);
+
+      // na beurt 10 niet meer vragen: lus stopt toch
+      if (punten.size() < 10) {
+        String antwoord = JOptionPane.showInputDialog("Nog eens spelen? (JA/NEE)");
+        // alles behalve JA -> stoppen
+        if (!antwoord.equals("JA")) {
+          doorgaan = false;
+        }
+      }
+    }
+
+    // totaal: telpatroon over de lijst
+    int totaal = 0;
+    for (int p : punten) { // Integer -> int: ook automatisch
+      totaal += p;
+    }
+
+    // eindstand opbouwen in één String, \n = nieuwe regel
+    String eindstand = "Dit is de eindstand:\n";
+    eindstand += "Totaal: " + totaal + "\n";
+    eindstand += "========================\n";
+    eindstand += "Punten per beurt:\n";
+    // gewone for: index nodig voor het beurtnummer
+    for (int i = 0; i < punten.size(); i++) {
+      eindstand += "beurt " + (i + 1) + ": " + punten.get(i) + "\n"; // index 0 = beurt 1
+    }
+    eindstand += "========================\n";
+
+    // beurten met 6 punten, gescheiden door ", "
+    String besteBeurten = "";
+    for (int i = 0; i < punten.size(); i++) {
+      if (punten.get(i) == 6) {
+        // komma alleen als er al een beurt in staat -> geen komma vooraan of achteraan
+        if (!besteBeurten.equals("")) {
+          besteBeurten += ", ";
+        }
+        besteBeurten += (i + 1);
+      }
+    }
+    eindstand += "Beurten met de hoogste score: " + besteBeurten;
+
+    JOptionPane.showMessageDialog(null, eindstand);
   }
 }
